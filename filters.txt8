@@ -193,3 +193,18 @@ reddit.com##[page-type="community"] faceplate-img[src*="communityIcon"]
 ||drtuber.com^
 ||porn.com^$document
 ||porn.com^
+! --- অ্যাডাল্ট সাইটে ভিডিও লোড ও প্লেয়ার ব্লক ---
+*$media,domain=pornhub.com|xvideos.com|xnxx.com|xhamster.com|redtube.com|youporn.com|spankbang.com|eporner.com|beeg.com|hqporner.com|tnaflix.com|sunporno.com|drtuber.com|porn.com
+||*cdn*.pornhub.com^$media
+||*cdn*.xvideos.com^$media
+||*cdn*.xhamster.com^$media
+||*cdn*.xnxx.com^$media
+*.mp4$media
+*.m3u8$media
+*.mpd$media
+*.webm$media
+
+! ভিডিও প্লেয়ার ও কন্টেইনার লুকানো
+pornhub.com,xvideos.com,xnxx.com,xhamster.com,redtube.com,youporn.com,spankbang.com,eporner.com##video
+pornhub.com,xvideos.com,xnxx.com,xhamster.com,redtube.com,youporn.com,spankbang.com,eporner.com##[id*="player"]
+pornhub.com,xvideos.com,xnxx.com,xhamster.com,redtube.com,youporn.com,spankbang.com,eporner.com##[class*="video-player"]
