@@ -160,3 +160,36 @@ reddit.com##[page-type="community"] faceplate-img[src*="communityIcon"]
 ! 19. Generic Ad Placement Blocking
 ##div[data-testid="placementTracking"]
 ##article:has-text(/Ad|Promoted/i)
+! --- Dailymotion (/in ও পুরো ডোমেইন) ব্লক ---
+||dailymotion.com^$document
+||dailymotion.com^
+
+! --- একাধিক অ্যাডাল্ট/পর্ন সাইট ব্লক ---
+||pornhub.com^$document
+||pornhub.com^
+||xvideos.com^$document
+||xvideos.com^
+||xnxx.com^$document
+||xnxx.com^
+||xhamster.com^$document
+||xhamster.com^
+||redtube.com^$document
+||redtube.com^
+||youporn.com^$document
+||youporn.com^
+||spankbang.com^$document
+||spankbang.com^
+||eporner.com^$document
+||eporner.com^
+||beeg.com^$document
+||beeg.com^
+||hqporner.com^$document
+||hqporner.com^
+||tnaflix.com^$document
+||tnaflix.com^
+||sunporno.com^$document
+||sunporno.com^
+||drtuber.com^$document
+||drtuber.com^
+||porn.com^$document
+||porn.com^
