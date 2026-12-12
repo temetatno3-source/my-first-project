@@ -1,7 +1,3 @@
-! ==========================================
-! CUSTOM FILTERS
-! Quetta Browser / AdGuard-compatible rules
-! ==========================================
 
 ! 01. Brave Image Search
 ||search.brave.com/api/images$image,media
@@ -17,148 +13,6 @@ x.com##video
 x.com##[data-testid="tweetPhoto"]
 x.com##div:has([data-testid="videoPlayer"])
 x.com##div:has([data-testid="videoComponent"])
-
-! 02. Reddit NSFW Keyword URL Blocking
-||reddit.com/pron
-||reddit.com/sex
-||reddit.com/fuck
-||reddit.com/desifuck*
-||reddit.com/porn
-||reddit.com/nude
-||reddit.com/naked
-||reddit.com/hentai
-||reddit.com/erotic
-||reddit.com/onlyfans
-||reddit.com/xxx
-||reddit.com/playboy
-||reddit.com/rule34
-||reddit.com/nsfw
-||reddit.com/boobs
-||reddit.com/tits
-||reddit.com/pussy
-||reddit.com/dick
-||reddit.com/cock
-||reddit.com/anal
-||reddit.com/cum
-||reddit.com/orgasm
-||reddit.com/squirt
-||reddit.com/facial
-||reddit.com/milf
-||reddit.com/amateur
-||reddit.com/bdsm
-||reddit.com/blowjob
-||reddit.com/fetish
-||reddit.com/gangbang
-||reddit.com/camgirl
-||reddit.com/webcam
-||reddit.com/babe
-||reddit.com/slut
-||reddit.com/whore
-||reddit.com/creampie
-||reddit.com/hardcore
-||reddit.com/softcore
-||reddit.com/bhabhi
-||reddit.com/desinude*
-||reddit.com/indiannude*
-||reddit.com/pakistaninude*
-||reddit.com/banglasex*
-||reddit.com/banglanude*
-||reddit.com/mallu
-||reddit.com/leaks
-||reddit.com/mflix
-||reddit.com/megadrop*
-||reddit.com/deepfake
-||reddit.com/jailbait
-||reddit.com/incest
-||reddit.com/taboo
-||reddit.com/voyeur
-||reddit.com/exhibitionist
-||reddit.com/upskirt
-||reddit.com/downblouse
-||reddit.com/fap
-||reddit.com/swinger
-||reddit.com/orgy
-||reddit.com/threesome
-||reddit.com/handjob
-||reddit.com/footjob
-||reddit.com/titjob
-||reddit.com/deepthroat
-||reddit.com/xvideos
-||reddit.com/pornhub
-||reddit.com/xhamster
-||reddit.com/redtube
-||reddit.com/youporn
-||reddit.com/spankbang
-||reddit.com/masturbat
-||reddit.com/masterbat
-||reddit.com/masturbation
-||reddit.com/masterbatiotion
-||reddit.com/assfuck
-||reddit.com/ass
-||reddit.com/desigirls
-||reddit.com/desi_nsfw
-||reddit.com/desicelebs
-||reddit.com/desiaunties
-||reddit.com/desiboudi
-||reddit.com/kolkatababes
-||reddit.com/bdgirls
-||reddit.com/banglababes
-||reddit.com/indianslut
-||reddit.com/indianbabes
-||reddit.com/indianmodels
-||reddit.com/pakistanibabes
-||reddit.com/aagmaal
-||reddit.com/mmsbee
-||reddit.com/uncutmaza
-||reddit.com/choti
-||reddit.com/desikahani
-||reddit.com/antarvasna
-||reddit.com/savitabhabhi
-||reddit.com/viralkand
-||reddit.com/megalinks
-||reddit.com/megaleaks
-||reddit.com/leakedcontent
-||reddit.com/driveleaks
-||reddit.com/telegramleaks
-||reddit.com/discordleaks
-||reddit.com/premiumcontent
-||reddit.com/hotcontent
-||reddit.com/spicycontent
-||reddit.com/secretcontent
-||reddit.com/exclusivecontent
-||reddit.com/influencerleaks
-||reddit.com/streamerleaks
-||reddit.com/realbeauties
-||reddit.com/naturalbeauties
-||reddit.com/hotbeauties
-||reddit.com/curvy
-||reddit.com/thick
-||reddit.com/buxom
-||reddit.com/slimthick
-||reddit.com/petite
-||reddit.com/busty
-||reddit.com/fitgirls
-||reddit.com/nsfw_gif
-||reddit.com/nsfw_gifs
-||reddit.com/nsfw_images
-||reddit.com/nsfw_pics
-||reddit.com/nsfw_videos
-||reddit.com/nsfw_vids
-||reddit.com/nsfw_clips
-||reddit.com/nsfw_content
-||reddit.com/nsfw_galleries
-||reddit.com/nsfw_albums
-||reddit.com/nsfw_media
-||reddit.com/nsfw_posts
-||reddit.com/nsfw_threads
-||reddit.com/nsfw_links
-||reddit.com/nsfw_sub
-||reddit.com/nsfw_network
-||reddit.com/nsfw_hub
-||reddit.com/nsfw_zone
-||reddit.com/nsfw_world
-||reddit.com/nsfw_land
-
 ! 03. Other Website Blocking
 ||notrack.ai^$document
 ||grok.com^$document
@@ -170,15 +24,27 @@ x.com##div:has([data-testid="videoComponent"])
 ||betking.com^
 ||rumble.com^
 ||tumblr.com^
-
-! 04. X / Twitter Video Blocking
+! --- X.COM (TWITTER) VIDEO & VIDEO-THUMBNAIL ONLY BLOCK ---
 ||video.twimg.com^$domain=x.com
 ||v.attn.tv^$domain=x.com
-||twimg.com/.mp4$domain=x.com
-||twimg.com/.m3u8$domain=x.com
+||amp.twimg.com^$domain=x.com
+||pbs.twimg.com/ext_tw_video_thumb/$domain=x.com
+||pbs.twimg.com/amplify_video_thumb/$domain=x.com
+||pbs.twimg.com/tweet_video_thumb/$domain=x.com
+x.com##.mp4$media
+x.com##.m3u8$media
+
+! Hide video players, video posters, and video/card thumbnails without hiding regular tweet photos
 x.com##[data-testid="videoComponent"]
 x.com##[data-testid="videoPlayer"]
 x.com##video
+x.com##[poster]
+x.com##[data-testid="card.layoutLarge.media"]
+x.com##[data-testid="card.layoutSmall.media"]
+x.com##[data-testid="tweetPhoto"] img[src*="video_thumb"]
+x.com##article:has(video) [data-testid="tweetPhoto"]
+x.com##article:has([data-testid="videoPlayer"]) [data-testid="tweetPhoto"]
+
 
 ! 05. Reddit Promoted Ads
 reddit.com##shreddit-ad-post
